@@ -1,19 +1,33 @@
-footer{
-    background: rgb(52, 22, 3);
-    width: 100%;
+body{
+background: linear-gradient(135deg, #000000 0%, #e3b45d 100%);
+ font-family: "Baloo Tamma", serif;
+
+
 }
-footer .container{
-    padding: 20px 0 !important;
+#pro h1{
+    font-weight: 900;
 }
-footer h5{
-    font-size: 15px;
-    font-weight: 550;
-    color: antiquewhite;
+.card{
+    border-radius: 2px;
+    box-shadow: 0 6px 16px rgb(87, 3, 3);
+width: 17rem;
 }
-footer a{
-    color: rgb(211, 200, 178);
-    text-decoration: none;
+.card-img-top{
+    padding: 16px;
+    height: 13rem;
+    object-fit: contain;
 }
-footer a:hover{
-    text-decoration: underline;
+.txt{
+    color:rgb(134, 102, 60);
+    font-size: 0.90rem;
+height: 15px;
+}
+.btn{
+    font-weight: 700;
+    font-size: 0.8 rem;
+    border-radius: 3px;
+}
+h4{
+    color:rgb(103, 67, 19);
+    font-weight: 600;
 }
